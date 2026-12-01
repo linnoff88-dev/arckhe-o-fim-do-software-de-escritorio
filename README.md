@@ -1,6 +1,6 @@
 # O fim do software de escritório
 
-[![O fim do software de escritório](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)
+[![O fim do software de escritório](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/index.html)
 
 **[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ O fim do software de escritório é uma visão de Nei Maldaner sobre trabalhar c
 
 ## Guia e kit gratuitos
 
-Leia o **[guia completo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)** e baixe o **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
+Leia o **[guia completo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/index.html)** e baixe o **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
 
 - [Visão original de Nei Maldaner](docs/visao-original.md).
 - [Pedido por resultado, exemplo e resposta esperada](kit/pedido-por-resultado.md).
