@@ -1,60 +1,47 @@
-ï»¿# O fim do software de escritêÂ³rio
+# O fim do software de escritório
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[![O fim do software de escritório](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)
 
+**[Português](README.md) · [English](README.en.md) · [Español](README.es.md)**
 
-[![O fim do software de escritêÂ³rio](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+## O que é
 
-**[PortuguêÂªs](README.md) êÂ· [English](README.en.md) êÂ· [EspaêÂ±ol](README.es.md)**
-
-## O que êÂ©
-
-O fim do software de escritêÂ³rio êÂ© uma visêÂ£o de Nei Maldaner sobre trabalhar com inteligêÂªncia artificial a partir dos objetivos do negêÂ³cio. êâ° para profissionais, gestores e donos de empresas que gastam tempo preparando materiais, preenchendo sistemas e repetindo informaêÂ§êÂµes. O guia mostra como passar desse trabalho de preparaêÂ§êÂ£o para um processo de decisêÂ£o e execuêÂ§êÂ£o acompanhada. VocêÂª encontra exemplos, um plano de transiêÂ§êÂ£o e um kit gratuito para testar um processo com dados fictêÂ­cios. Para comeêÂ§ar, basta ler e escolher uma tarefa que vocêÂª conheêÂ§a bem.
+O fim do software de escritório é uma visão de Nei Maldaner sobre trabalhar com inteligência artificial a partir dos objetivos do negócio. É para profissionais, gestores e donos de empresas que gastam tempo preparando materiais, preenchendo sistemas e repetindo informações. O guia mostra como passar desse trabalho de preparação para um processo de decisão e execução acompanhada. Você encontra exemplos, um plano de transição e um kit gratuito para testar um processo com dados fictícios. Para começar, basta ler e escolher uma tarefa que você conheça bem.
 
 ## Guia e kit gratuitos
 
-Leia o **[guia completo](https://linnoff88-dev.github.io/arckhe-/guia/)** e baixe o **[kit](https://linnoff88-dev.github.io/arckhe-/kit-inteligencia-operacional.zip)**.
+Leia o **[guia completo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)** e baixe o **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
 
-- [VisêÂ£o original de Nei Maldaner](docs/visao-original.md).
+- [Visão original de Nei Maldaner](docs/visao-original.md).
 - [Pedido por resultado, exemplo e resposta esperada](kit/pedido-por-resultado.md).
 - [Mapa do processo](kit/mapa-do-processo.md).
-- [MediêÂ§êÂ£o de tempo e qualidade](kit/medir-antes-depois.csv).
-- [Registro de decisêÂ£o e acompanhamento](kit/decisao-e-acompanhamento.md).
+- [Medição de tempo e qualidade](kit/medir-antes-depois.csv).
+- [Registro de decisão e acompanhamento](kit/decisao-e-acompanhamento.md).
 
 ## Executar o exemplo opcional
 
-Requer Python 3.9+. Extraia o ZIP e abra o terminal na pasta que contêÂ©m kit, ou execute na raiz deste repositêÂ³rio:
+Requer Python 3.9+. Extraia o ZIP e abra o terminal na pasta que contém kit, ou execute na raiz deste repositório:
 
 ```bash
 python3 kit/conferir_exemplo.py
 ```
 
-Windows: `py -3 kit/conferir_exemplo.py`. Sem Python, siga a conferêÂªncia manual no guia.
+Windows: `py -3 kit/conferir_exemplo.py`. Sem Python, siga a conferência manual no guia.
 
-Esperado: C001 (76 dias) e C004 (46 dias), duplicidade C004 e data ausente C003. Zero mensagens enviadas. **Conferidor determinêÂ­stico, sem IA ou rede.** Para usar IA, copie o pedido e anexe o CSV na conversa de uma ferramenta que vocêÂª jêÂ¡ utiliza. Nenhum ganho de produtividade empresarial foi medido.
+Esperado: C001 (76 dias) e C004 (46 dias), duplicidade C004 e data ausente C003. Zero mensagens enviadas. **Conferidor determinístico, sem IA ou rede.** Para usar IA, copie o pedido e anexe o CSV na conversa de uma ferramenta que você já utiliza. Nenhum ganho de produtividade empresarial foi medido.
 
-## VêÂ­deo
+## Vídeo
 
-ê°Å¸Å½Â¬ [Assistir ao vêÂ­deo](https://linnoff88-dev.github.io/arckhe-/videos/) ê¢â¬â VêÂ­deo com voz e legendas em portuguêÂªs.
+🎬 [Assistir ao vídeo](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/videos/) — Vídeo com voz e legendas em português.
 
 ## Autoria e fontes
 
-Tese de Nei Maldaner; conteêÂºdo educacional aberto. FalêÂªncias e reduêÂ§êÂ£o de equipes sêÂ£o cenêÂ¡rios, nêÂ£o previsêÂµes garantidas. [OIT (2025)](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) êÂ· [Microsoft Work IQ](https://www.microsoft.com/en-us/copilot/features/work-iq).
+Tese de Nei Maldaner; conteúdo educacional aberto. Falências e redução de equipes são cenários, não previsões garantidas. [OIT (2025)](https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure) · [Microsoft Work IQ](https://www.microsoft.com/en-us/copilot/features/work-iq).
 
-## ManutenêÂ§êÂ£o
+## Manutenção
 
-O conteêÂºdo PT estêÂ¡ em docs/guia-completo.md. `python3 scripts/gerar_guia.py` usa o template ARCKHÉ preservado e requer o pacote Python markdown. TraduêÂ§êÂµes: ARCKHÉ-traduz pela assinatura. A geraêÂ§êÂ£o do guia substitui o HTML PT; preserve qualquer embed de vêÂ­deo que jêÂ¡ tiver sido publicado. PublicaêÂ§êÂ£o via git/GitHub Pages.
+O conteúdo PT está em docs/guia-completo.md. `python3 scripts/gerar_guia.py` usa o template ARCKHÉ AI preservado e requer o pacote Python markdown. Traduções: arckhe-traduz pela assinatura. A geração do guia substitui o HTML PT; preserve qualquer embed de vídeo que já tiver sido publicado. Publicação via git/GitHub Pages.
 
-## Migrar para a nova atuaêÂ§êÂ£o
+## Migrar para a nova atuação
 
-O kit inclui [mapa de migraêÂ§êÂ£o](kit/migrar-por-resultado.md), [regras e exceêÂ§êÂµes](kit/regras-e-excecoes.md) e [novas funêÂ§êÂµes e responsabilidades](kit/novas-funcoes.md). SêÂ£o modelos de planejamento e teste, sem implantaêÂ§êÂ£o automêÂ¡tica.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+O kit inclui [mapa de migração](kit/migrar-por-resultado.md), [regras e exceções](kit/regras-e-excecoes.md) e [novas funções e responsabilidades](kit/novas-funcoes.md). São modelos de planejamento e teste, sem implantação automática.
