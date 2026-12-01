@@ -4,12 +4,12 @@
     "1": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/capa.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/capa.png",
       "shots": [
         {
           "type": "capa",
           "at": "@start",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/capa.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/capa.png",
           "zoom": [
             1,
             1.03
@@ -91,12 +91,12 @@
     "2": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/preparacao.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/preparacao.png",
       "shots": [
         {
           "type": "foto",
           "at": "Uma empresa quer",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/preparacao.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/preparacao.png",
           "focus": [
             0.5,
             0.5
@@ -180,12 +180,12 @@
     "3": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/inteligencia.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/inteligencia.png",
       "shots": [
         {
           "type": "foto",
           "at": "A inteligência artificial",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/inteligencia.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/inteligencia.png",
           "focus": [
             0.5,
             0.5
@@ -288,12 +288,12 @@
     "4": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/resultado.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/resultado.png",
       "shots": [
         {
           "type": "foto",
           "at": "Passo um",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/resultado.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/resultado.png",
           "focus": [
             0.5,
             0.5
@@ -380,12 +380,12 @@
     "5": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/contexto.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/contexto.png",
       "shots": [
         {
           "type": "foto",
           "at": "Passo dois",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/contexto.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/contexto.png",
           "focus": [
             0.5,
             0.5
@@ -490,12 +490,12 @@
     "6": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/acao.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/acao.png",
       "shots": [
         {
           "type": "foto",
           "at": "Passo três",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/acao.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/acao.png",
           "focus": [
             0.5,
             0.5
@@ -600,12 +600,12 @@
     "7": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/prova.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/prova.png",
       "shots": [
         {
           "type": "foto",
           "at": "No exemplo do kit",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/prova.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/prova.png",
           "focus": [
             0.5,
             0.5
@@ -731,12 +731,12 @@
     "8": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/mercado.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/mercado.png",
       "shots": [
         {
           "type": "foto",
           "at": "Minha visêo",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/mercado.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/mercado.png",
           "focus": [
             0.5,
             0.5
@@ -817,7 +817,7 @@
         {
           "type": "foto",
           "at": "O estudo da",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/oit.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/oit.png",
           "focus": [
             0.5,
             0.5
@@ -882,12 +882,12 @@
     "9": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/arquitetura.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/arquitetura.png",
       "shots": [
         {
           "type": "foto",
           "at": "O software continua",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/arquitetura.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/arquitetura.png",
           "focus": [
             0.5,
             0.5
@@ -1015,12 +1015,12 @@
     "10": {
       "takeaway": false,
       "header": false,
-      "fundo": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/prepare.png",
+      "fundo": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/prepare.png",
       "shots": [
         {
           "type": "foto",
           "at": "Agora você tem",
-          "src": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/media/prepare.png",
+          "src": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/prepare.png",
           "focus": [
             0.5,
             0.5

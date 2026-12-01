@@ -1,6 +1,6 @@
 # Arte e direçêo
 
-Geradas com imagegen nativo do Codex pela assinatura, sem API de imagem. Banners finais em guia/assets/. Imagens originais e cenas do vídeo em ~/projetos/output/o-fim-do-software-de-escritorio/media/.
+Geradas com imagegen nativo do Codex pela assinatura, sem API de imagem. Banners finais em guia/assets/. Imagens originais e cenas do vídeo em ~/projetos/output/arckhe-o-fim-do-software-de-escritorio/media/.
 
 ## Prompts de produçêo
 

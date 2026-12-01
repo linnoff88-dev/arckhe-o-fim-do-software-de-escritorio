@@ -1,5 +1,5 @@
 {
- "video": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/entrega/o-fim-do-software-de-escritorio.mp4",
+ "video": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/entrega/o-fim-do-software-de-escritorio.mp4",
  "dur": 177.04,
  "ok": true,
  "vazio_max": 0.8,
@@ -7,7 +7,7 @@
  "liso_pct": 0.0,
  "liso_reprova_nivel": 0.6,
  "liso_teto": 0.5,
- "relatorio": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/v2/verification/build-v2-pt-b01.json",
+ "relatorio": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/v2/verification/build-v2-pt-b01.json",
  "quadros_vazios": [],
  "trechos_parados": [],
  "quadros_lisos": [
@@ -1002,6 +1002,6 @@
  ],
  "motivo": "",
  "aviso": "área lisa (foto escura ou painel vazio?) em 44.5–91 s, 92.5–105 s, 112.5–176.5 s",
- "sheet": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/v2/verification/sheet-viral-o-fim-do-software-de-escritorio.jpg",
- "sheet_marcados": "/home/nmaldaner/projetos/output/o-fim-do-software-de-escritorio/v2/verification/sheet-marcados-o-fim-do-software-de-escritorio.jpg"
+ "sheet": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/v2/verification/sheet-viral-o-fim-do-software-de-escritorio.jpg",
+ "sheet_marcados": "/home/nmaldaner/projetos/output/arckhe-o-fim-do-software-de-escritorio/v2/verification/sheet-marcados-o-fim-do-software-de-escritorio.jpg"
 }
