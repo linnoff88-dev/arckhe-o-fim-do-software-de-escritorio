@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![The End of Office Software](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/en/)
+[![The End of Office Software](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/)](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/en/)
 
 ## What It Is
 
@@ -10,7 +10,7 @@ The End of Office Software is Nei Maldaner’s vision for working with artificia
 
 ## Free Guide and Kit
 
-Read the **[complete guide](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/en/)** and download the **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/arckhe-/kit-inteligencia-operacional.zip)**.
+Read the **[complete guide](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/en/)** and download the **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
 
 - [Nei Maldaner’s original vision](docs/visao-original.md) (in Portuguese).
 - [Request by outcome, example, and expected response](kit/en/pedido-por-resultado.md).
@@ -32,7 +32,7 @@ Expected: C001 (76 days) and C004 (46 days), duplicate C004, and missing date C0
 
 ## Video
 
-🎬 [Watch the video](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/arckhe-/videos/) — Video with Portuguese voice and subtitles.
+🎬 [Watch the video](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/videos/) — Video with Portuguese voice and subtitles.
 
 ## Authorship and Sources
 
