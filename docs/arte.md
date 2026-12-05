@@ -4,7 +4,7 @@ Geradas com imagegen nativo do Codex pela assinatura, sem API de imagem. Banners
 
 ## Prompts de produçêo
 
-- Capa PT: editorial cARCKHÉtográfico 16:9, título exato “O FIM DO SOFTWARE DE ESCRITÓRIO”, subtítulo “A IA participa do trabalho. Você está preparado?”. Janelas de planilha, documento, apresentaçêo, CRM, reuniêo, e-mail e relatório ligadas a um espaço de decisêo. Fundo escuro e luz de palco âmbar, letras brancas e ESCRITÓRIO em dourado. Sem pessoas ou mascotes.
+- Capa PT: editorial cinematográfico 16:9, título exato “O FIM DO SOFTWARE DE ESCRITÓRIO”, subtítulo “A IA participa do trabalho. Você está preparado?”. Janelas de planilha, documento, apresentaçêo, CRM, reuniêo, e-mail e relatório ligadas a um espaço de decisêo. Fundo escuro e luz de palco âmbar, letras brancas e ESCRITÓRIO em dourado. Sem pessoas ou mascotes.
 - Capa EN: ediçêo da PT preservando composiçêo e cena, título “THE END OF OFFICE SOFTWARE”, subtítulo “AI takes part in the work. Are you ready?”.
 - Capa ES: ediçêo da PT preservando composiçêo e cena, título “EL FIN DEL SOFTWARE DE OFICINA”, subtítulo “La IA participa en el trabajo. ¿Estás preparado?”.
 - Grade universal: seis painéis com objetos 3D de planilha, documento, apresentaçêo, CRM, reuniêo e indicadores, conectados a um resultado. Sem texto em qualquer idioma, luz de palco quente e detalhes discretos em verde, azul e laranja. A mesma imagem atende PT/EN/ES sem texto português residual.
