@@ -10,7 +10,7 @@ The End of Office Software is Nei Maldaner’s vision for working with artificia
 
 ## Free Guide and Kit
 
-Read the **[complete guide](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/en/)** and download the **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
+Read the **[complete guide](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/en/)** and download the **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip/)**.
 
 - [Nei Maldaner’s original vision](docs/visao-original.md) (in Portuguese).
 - [Request by outcome, example, and expected response](kit/en/pedido-por-resultado.md).

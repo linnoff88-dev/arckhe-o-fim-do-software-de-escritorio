@@ -10,7 +10,7 @@ El fin del software de oficina es una visión de Nei Maldaner sobre trabajar con
 
 ## Guía y kit gratuitos
 
-Lee la **[guía completa](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/es/)** y descarga el **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip)**.
+Lee la **[guía completa](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/guia/es/)** y descarga el **[kit](https://linnoff88-dev.github.io/arckhe-o-fim-do-software-de-escritorio/kit-inteligencia-operacional.zip/)**.
 
 - [Visión original de Nei Maldaner (en portugués)](docs/visao-original.md).
 - [Solicitud por resultado, ejemplo y respuesta esperada](kit/es/pedido-por-resultado.md).
